@@ -1,0 +1,13 @@
+# build output and tools
+.pio/
+.venv/
+.vscode/
+.pio-install.log
+.DS_Store
+
+# your Wi-Fi update password
+secrets.ini
+
+# rendered previews and the factory firmware backup stay local
+preview/
+backup/
